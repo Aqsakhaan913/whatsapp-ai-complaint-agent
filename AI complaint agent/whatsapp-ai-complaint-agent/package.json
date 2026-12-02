@@ -1,0 +1,12 @@
+{
+  "name": "whatsapp-ai-complaint-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Secure login and API gateway for an AI-powered WhatsApp complaint management CRM (n8n + OpenAI)",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "hash-password": "node tools/hash-password.js"
+  },
+  "license": "MIT"
+}
